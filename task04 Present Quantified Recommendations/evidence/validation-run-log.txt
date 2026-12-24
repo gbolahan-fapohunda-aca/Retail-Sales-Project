@@ -1,6 +1,0 @@
-T01 PASS: Baseline net sales 699,180.00 and GP 244,662.88; uplift A 9,090.34, B 3,747.28, C 2,341.43; rank A, B, C
-T02 PASS: exit code 0; transactions=0; baseline net sales=0.0; uplifts=[0.0, 0.0, 0.0]; stderr=''
-T03 PASS: price_up=0.25: rejected=True, output written=False; returns_cut=1.5: rejected=True, output written=False; cost_cut=-0.05: rejected=True, output written=False
-T04 PASS: Baseline net 2000.0, GP 800.0; uplift A 120.00, B 90.00, C 75.00; rank A, B, C; combined net 2249.50, uplift 299.75
-T05 PASS: order B, C, A; uplifts [3747.28, 2341.43, 909.03]; sorted descending=True; base rerun identical=True
-T06 PASS: Net sales 699,180.00; GP 244,662.88; 39 returns worth 55,790; monthly margins match=True; category figures match=True
