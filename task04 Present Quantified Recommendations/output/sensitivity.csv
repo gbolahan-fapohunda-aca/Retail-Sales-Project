@@ -1,0 +1,10 @@
+lever,case,assumption,gp_uplift,rank_in_case
+A,low,cost_cut=0.01,4545.1711999999825,1
+A,base,cost_cut=0.02,9090.342400000023,1
+A,high,cost_cut=0.03,13635.513600000006,1
+B,low,returns_cut=0.1,1498.9120000000112,3
+B,base,returns_cut=0.25,3747.280000000028,2
+B,high,returns_cut=0.5,7494.559999999998,2
+C,low,price_up=0.01,1177.8325499999337,3
+C,base,price_up=0.02,2341.4251000000513,3
+C,high,price_up=0.03,3490.7776499999454,3

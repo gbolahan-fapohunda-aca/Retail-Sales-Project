@@ -1,0 +1,9 @@
+metric,value,type
+transactions,483.0,observed
+returned,39.0,observed
+net_sales,699180.0,observed
+gross_profit,244662.88,observed
+margin,0.3499283160273463,observed
+return_rate,0.08074534161490683,observed
+returned_line_value,55790.0,observed
+returned_value_share,0.073896976038783,observed

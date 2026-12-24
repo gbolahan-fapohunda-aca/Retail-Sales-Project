@@ -1,0 +1,71 @@
+{
+ "assumptions": {
+  "cost_cut": 0.02,
+  "returns_cut": 0.25,
+  "returns_cats": [
+   "Electronics",
+   "Accessories"
+  ],
+  "price_up": 0.02,
+  "elasticity": -0.5,
+  "price_region": "South"
+ },
+ "observed": {
+  "transactions": 483,
+  "returned": 39,
+  "net_sales": 699180.0,
+  "gross_profit": 244662.88,
+  "margin": 0.3499283160273463,
+  "return_rate": 0.08074534161490683,
+  "returned_line_value": 55790.0,
+  "returned_value_share": 0.073896976038783
+ },
+ "baseline": {
+  "net_sales": 699180.0,
+  "cost": 454517.12,
+  "gross_profit": 244662.88,
+  "margin": 0.3499283160273463
+ },
+ "combined": {
+  "net_sales": 710003.4439999999,
+  "cost": 449999.177565,
+  "gross_profit": 260004.26643499988,
+  "margin": 0.36620141582721666
+ },
+ "combined_uplift": 15341.386434999877,
+ "ranking": [
+  {
+   "rank": 1,
+   "lever": "A",
+   "action": "Cut unit costs 2% (supplier terms)",
+   "scenario_net_sales": 699180.0,
+   "scenario_gross_profit": 253753.22240000003,
+   "scenario_margin": 0.3629297497067994,
+   "gp_uplift": 9090.342400000023,
+   "net_sales_change": 0.0,
+   "margin_change_pp": 1.3001433679453112
+  },
+  {
+   "rank": 2,
+   "lever": "B",
+   "action": "Avoid 25% of returns in Electronics and Accessories",
+   "scenario_net_sales": 708565.0,
+   "scenario_gross_profit": 248410.16000000003,
+   "scenario_margin": 0.3505820355224997,
+   "gp_uplift": 3747.280000000028,
+   "net_sales_change": 9385.0,
+   "margin_change_pp": 0.06537194951534153
+  },
+  {
+   "rank": 3,
+   "lever": "C",
+   "action": "Raise South prices 2% (unit change -1.0%)",
+   "scenario_net_sales": 700575.52,
+   "scenario_gross_profit": 247004.30510000006,
+   "scenario_margin": 0.3525734172098963,
+   "gp_uplift": 2341.4251000000513,
+   "net_sales_change": 1395.5200000000186,
+   "margin_change_pp": 0.26451011825500137
+  }
+ ]
+}
